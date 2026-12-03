@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Kaffah AI Concierge — Asisten Komunitas Mastodon</title>
+    <meta
+      name="description"
+      content="Asisten komunitas jaringan Mastodon (Fediverse) berlandaskan prinsip Islamicity Kaffah: akhlak komunikasi, keadilan muamalah, maslahat sosial, dan sikap ilmiah rendah hati."
+    />
+    <meta property="og:title" content="Kaffah AI Concierge — Asisten Komunitas Mastodon" />
+    <meta
+      property="og:description"
+      content="Asisten komunitas jaringan Mastodon (Fediverse) berlandaskan prinsip Islamicity Kaffah."
+    />
+    <meta property="og:type" content="website" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600;9..144,700&family=JetBrains+Mono:wght@400;500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <script>
+      (function () {
+        try {
+          var saved = localStorage.getItem('kaffah-theme');
+          var prefersDark = window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches;
+          if (saved === 'dark' || (!saved && prefersDark)) {
+            document.documentElement.classList.add('dark');
+          }
+        } catch (e) {}
+      })();
+    </script>
+  </head>
+  <body class="bg-[#F7F6F2] dark:bg-[#111412] text-[#1A1D1B] dark:text-[#ECEEEB] antialiased selection:bg-[#14532D]/15 dark:selection:bg-[#52C488]/25 selection:text-[#14532D] dark:selection:text-[#52C488] transition-colors duration-150">
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>
+
